@@ -1,12 +1,12 @@
 {
-  "version": "0.21.2",
+  "version": "0.21.3",
   "description": "Living documentation for projects built with AI agents",
   "homepage": "https://github.com/henriquesakata/cerne",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/henriquesakata/cerne/releases/download/v0.21.2/cerne_v0.21.2_windows_amd64.exe#/cerne.exe",
-      "hash": "db00f2a2fc9fc8ad9c0da0a3f58ccce52cc3e6f4110d860fb4cc3d8bfbca0427"
+      "url": "https://github.com/henriquesakata/cerne/releases/download/v0.21.3/cerne_v0.21.3_windows_amd64.exe#/cerne.exe",
+      "hash": "49feedf2c73bde36842a648096fb62709b221d60372a4d8a5e8657a314ec0c3b"
     }
   },
   "bin": "cerne.exe",
